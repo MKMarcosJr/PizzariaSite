@@ -47,13 +47,13 @@ body {
   object-fit: cover;
 }
 
-/* BOTÕES (TODOS) */
+
 .btn {
   border-radius: 8px;
   transition: 0.3s;
 }
 
-/* REMOVE TODAS CORES PADRÃO DO BOOTSTRAP */
+
 .btn-primary,
 .btn-success,
 .btn-danger,
@@ -75,7 +75,7 @@ body {
   transform: scale(1.05);
 }
 
-/* LINKS */
+
 a {
   color: #ff6a00 !important;
 }
